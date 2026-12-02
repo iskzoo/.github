@@ -37,6 +37,7 @@ This organization holds the code behind the agency's internal software. A small 
 |---|---|
 | `app__` | A web application |
 | `py__` | A scheduled pipeline or tool |
+| `BI__` | Power BI files |
 | `isk-` | A shared library used across projects |
 | `infra__` | Hosting and infrastructure configuration |
 | `ISKDW__` | SQL Server database objects, one repository per database |
